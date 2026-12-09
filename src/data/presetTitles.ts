@@ -15,19 +15,19 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-002',
-    title: '居酒屋串刺し理解らせ。個室でイチャつく巨乳女を潰れた彼氏の前で代わる代わる連続中出し',
+    title: '居酒屋串刺し理解らせ。 個室でイチャつく巨乳女を潰れた彼氏の前で代わる代わる連続中出し',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1nhdtc00256&af_id=qb07-001&ch=reward_ranking&ch_id=link',
     enabled: true,
   },
   {
     id: 'preset-003',
-    title: '最強ヒロインと24時間パイズリ・手コキ・本番で射精(イカ)され続ける',
+    title: '最強ヒロインと24時間パイズリ・手コキ・本番で射精（イカ）され続ける',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsnos00384&af_id=qb07-001&ch=reward_ranking&ch_id=link',
     enabled: true,
   },
   {
     id: 'preset-004',
-    title: 'セックスレスの原因、彼女なんじゃない？抱きたくなるエロ〜いキスとフェラで落としてあげる',
+    title: 'セックスレスの原因、彼女なんじゃない？抱きたくなるエロ～いキスとフェラで落としてあげる',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dcawd00964&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -57,7 +57,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-009',
-    title: 'いやぁ！！だめだめだめぇぇっ！！！！ 中出しを嫌がり必死に抵抗する女を完全絶望させる中出し 8時間',
+    title: 'いやぁ！！だめだめだめぇぇぇっ！！！！ 中出しを嫌がり必死に抵抗する女を完全絶望させる中出し 8時間',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Drbb00241&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -75,7 +75,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-012',
-    title: 'ノーカットなまなまクリニック 神対応ナース合計16発',
+    title: 'ノーカットなまなまクリニック 神膣対応ナース合計16発',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1namh00077&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -87,7 +87,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-014',
-    title: '9才のパイパン子宮に12発 緊張の真正中出し解禁',
+    title: '19才のパイパン子宮に12発 緊張の真正中出し解禁',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1namh00047&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -99,7 +99,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-016',
-    title: '最高に美人でド痴女なW会社長に意識飛ぶ寸前まで射精され続けた12時間',
+    title: '最高に美人でド痴女なW女社長に意識飛ぶ寸前まで射精され続けた12時間',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Debwh00146&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -117,7 +117,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-019',
-    title: 'オフィス街で見つけた30代のバリキャリ女子 ぬるぬる性感マッサージでオフィス疲れご無沙汰おま○こが激濡れ',
+    title: 'オフィス街で見つけた30代のバリキャリ女子 ぬるぬる性感マッサージでオフィス疲れご無沙汰おま〇こが激濡れ',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3D1sdmm00242&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -129,7 +129,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-021',
-    title: '結婚2年目誰にも言えない借金NTR身体で返済メス落ち',
+    title: '結婚2年目誰にも言えない借金NTR身体で返済メス堕ち',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dh_1133pako00095&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -141,7 +141,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-023',
-    title: '美人スイマー用に用意されていたのは乳首がはみ出そうな競泳水着でした。',
+    title: '美人スイマーに用意されていたのは乳首がはみ出そうな競泳水着でした。',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00073&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -159,7 +159,7 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-026',
-    title: '年下の学生に溺れる時給1249円の不倫’中出し’パートタイム。',
+    title: '年下の学生に溺れる時給1249円の不倫‘中出し‘パートタイム。',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Droe00407&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
@@ -195,20 +195,20 @@ export const PRESET_TITLES: PresetTitle[] = [
   },
   {
     id: 'preset-032',
-    title: '告白を迫ってくる幼なじみはボクだけのヒロイン 〜美谷さんは告らせたい〜',
+    title: '告白を迫ってくる幼なじみはボクだけのヒロイン ～美谷さんは告らせたい～',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Ddass00471&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
   {
     id: 'preset-033',
-    title: '1000年に一人の女子〇生から求愛を受けた担任教師は全てを捨て教えてとの禁断性交に溺れた。',
+    title: '1000年に一人の女子〇生から求愛を受けた担任教師は全てを捨て教え子との禁断性交に溺れた。',
     affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fav%2Fcontent%2F%3Fid%3Dsone00811&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
   {
     id: 'preset-034',
     title: '最強ヒロインのパイズリ挟射',
-    affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fvideo.dmm.co.jp%2Fmonthly%2Fstandard%2F-%2Fdetail%2F%3D%2Fcid%3Dsone00912%2F&af_id=qb07-001&ch=search_link&ch_id=link',
+    affiliateUrl: 'https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fmonthly%2Fstandard%2F-%2Fdetail%2F%3D%2Fcid%3Dsone00912%2F&af_id=qb07-001&ch=search_link&ch_id=link',
     enabled: true,
   },
 ];
