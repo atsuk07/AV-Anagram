@@ -5,6 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <title>AVアナグラム</title>
+    <!--
+      Google Analytics 4 (gtag.js)
+      TODO: 下の GA_MEASUREMENT_ID を GA4 の測定ID（G- で始まる）に置き換える。
+      プレースホルダーのままやと読み込まへんので、計測は送られへん。
+    -->
+    <script>
+      (function () {
+        var GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+        if (!/^G-[A-Z0-9]+$/.test(GA_MEASUREMENT_ID) || GA_MEASUREMENT_ID === 'G-XXXXXXXXXX') return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', GA_MEASUREMENT_ID);
+      })();
+    </script>
   </head>
   <body class="bg-slate-900 text-slate-100 min-h-screen">
     <div id="root"></div>
