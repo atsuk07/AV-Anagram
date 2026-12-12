@@ -178,8 +178,8 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-900 text-slate-100 py-8 px-4 font-sans antialiased">
-      <header className="max-w-3xl mx-auto mb-8 text-center">
+    <div className="min-h-screen bg-slate-900 text-slate-100 py-5 sm:py-8 px-3 sm:px-4 font-sans antialiased">
+      <header className="max-w-3xl mx-auto mb-5 sm:mb-8 text-center">
         <h1 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-pink-400 via-rose-400 to-purple-400 inline-block">
           AVアナグラム
         </h1>

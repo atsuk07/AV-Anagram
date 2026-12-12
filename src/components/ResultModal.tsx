@@ -92,7 +92,7 @@ export const ResultModal: React.FC<ResultModalProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm animate-fade-in">
       <div
-        className={`w-full max-w-md bg-slate-800 border rounded-2xl p-6 shadow-2xl text-center space-y-5 ${
+        className={`w-full max-w-md bg-slate-800 border rounded-2xl p-4 sm:p-6 shadow-2xl text-center space-y-4 sm:space-y-5 ${
           isCorrect
             ? 'border-emerald-500/50 shadow-emerald-500/10 animate-bounce-gentle'
             : 'border-rose-500/50 shadow-rose-500/10 animate-shake'

@@ -54,36 +54,36 @@ export const TitleInput: React.FC<TitleInputProps> = ({
   };
 
   return (
-    <div className="max-w-xl mx-auto bg-slate-800 rounded-xl p-6 shadow-2xl border border-slate-700">
+    <div className="max-w-xl mx-auto bg-slate-800 rounded-xl p-4 sm:p-6 shadow-2xl border border-slate-700">
       <div className="text-center mb-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 bg-pink-500/10 text-pink-400 rounded-full text-sm font-medium mb-2 border border-pink-500/20">
           <Sparkles className="w-4 h-4" />
           <span>AVアナグラム</span>
         </div>
-        <h1 className="text-3xl font-bold tracking-tight text-white mb-2">
+        <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-2">
           モードを選択
-        </h1>
+        </h2>
         <p className="text-slate-400 text-sm">
           自分で問題を作成するか、登録済み作品からランダムに出題して遊べます！
         </p>
       </div>
 
       {/* Mode Selection Tabs */}
-      <div className="grid grid-cols-2 gap-3 mb-6 bg-slate-900/60 p-1.5 rounded-xl border border-slate-700">
+      <div className="grid grid-cols-2 gap-1.5 sm:gap-3 mb-6 bg-slate-900/60 p-1.5 rounded-xl border border-slate-700">
         <button
           type="button"
           onClick={() => {
             setMode('custom');
             setError(null);
           }}
-          className={`py-2.5 px-4 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2 ${
+          className={`py-2.5 px-2 sm:px-4 rounded-lg font-bold text-sm whitespace-nowrap transition-all flex items-center justify-center gap-1.5 sm:gap-2 ${
             mode === 'custom'
               ? 'bg-gradient-to-r from-pink-600 to-rose-600 text-white shadow-md'
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
           }`}
         >
           <Edit3 className="w-4 h-4" />
-          <span>自分で問題を作る</span>
+          <span>自分で作る</span>
         </button>
 
         <button
@@ -92,7 +92,7 @@ export const TitleInput: React.FC<TitleInputProps> = ({
             setMode('random');
             setError(null);
           }}
-          className={`py-2.5 px-4 rounded-lg font-bold text-sm transition-all flex items-center justify-center gap-2 ${
+          className={`py-2.5 px-2 sm:px-4 rounded-lg font-bold text-sm whitespace-nowrap transition-all flex items-center justify-center gap-1.5 sm:gap-2 ${
             mode === 'random'
               ? 'bg-gradient-to-r from-pink-600 to-rose-600 text-white shadow-md'
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
@@ -174,7 +174,7 @@ export const TitleInput: React.FC<TitleInputProps> = ({
       ) : (
         /* Random Preset Selection Mode */
         <div className="space-y-6">
-          <div className="bg-slate-900/60 p-5 rounded-xl border border-slate-700/80 space-y-3 text-center">
+          <div className="bg-slate-900/60 p-4 sm:p-5 rounded-xl border border-slate-700/80 space-y-3 text-center">
             <div className="inline-flex items-center justify-center w-12 h-12 bg-pink-500/20 text-pink-400 rounded-full mb-1 border border-pink-500/30">
               <Dices className="w-6 h-6" />
             </div>
