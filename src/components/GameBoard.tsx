@@ -102,7 +102,7 @@ const SortableCardItem: React.FC<SortableCardProps> = ({
       }`}
     >
       {/* Top Bar with Checkbox & Quick Move Button */}
-      <div className="w-full pt-1.5 pb-1 px-2 flex justify-between items-center bg-slate-900/40 rounded-t-xl border-b border-slate-700/50">
+      <div className="w-full pt-1 pb-0.5 px-1 sm:pt-1.5 sm:pb-1 sm:px-2 flex justify-between items-center gap-1 bg-slate-900/40 rounded-t-xl border-b border-slate-700/50">
         <div
           onClick={(e) => {
             e.stopPropagation();
@@ -142,7 +142,7 @@ const SortableCardItem: React.FC<SortableCardProps> = ({
         {...attributes}
         {...listeners}
         onClick={() => onToggleSelect(card.id)}
-        className={`px-3 py-2 sm:px-4 sm:py-2.5 w-full rounded-b-xl font-bold text-center transition-all cursor-grab active:cursor-grabbing flex items-center justify-center min-w-[48px] gap-1.5 touch-none ${
+        className={`px-2 py-1.5 sm:px-4 sm:py-2.5 w-full rounded-b-xl font-bold text-center transition-all cursor-grab active:cursor-grabbing flex items-center justify-center min-w-[44px] gap-1 sm:gap-1.5 touch-none ${
           card.isUsed
             ? 'bg-slate-800/40 text-slate-500 line-through opacity-60'
             : card.isGroup
@@ -150,7 +150,7 @@ const SortableCardItem: React.FC<SortableCardProps> = ({
             : 'bg-slate-700/90 hover:bg-slate-650 text-white'
         }`}
       >
-        <GripVertical className="w-3.5 h-3.5 text-slate-400 opacity-60" />
+        <GripVertical className="hidden sm:block w-3.5 h-3.5 text-slate-400 opacity-60" />
         <span className="text-base sm:text-lg tracking-wider">
           {card.text}
         </span>
@@ -384,7 +384,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
   return (
     <div className="max-w-3xl mx-auto space-y-6">
       {/* Top Header Controls */}
-      <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-800/80 p-4 rounded-xl border border-slate-700">
+      <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-800/80 p-3 sm:p-4 rounded-xl border border-slate-700">
         <div>
           <span className="text-xs font-semibold text-pink-400 uppercase tracking-wider block">
             Difficulty
@@ -407,12 +407,12 @@ export const GameBoard: React.FC<GameBoardProps> = ({
             {copied ? (
               <>
                 <Check className="w-4 h-4" />
-                <span>URLをコピーしました！</span>
+                <span className="whitespace-nowrap">コピー<span className="hidden sm:inline">しました</span>！</span>
               </>
             ) : (
               <>
                 <Share2 className="w-4 h-4" />
-                <span>この問題をシェア</span>
+                <span className="whitespace-nowrap"><span className="hidden sm:inline">この問題を</span>シェア</span>
               </>
             )}
           </button>
@@ -422,7 +422,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
             className="flex items-center gap-1.5 px-3 py-1.5 bg-slate-700 hover:bg-slate-600 text-slate-200 rounded-lg text-sm font-medium transition-colors"
           >
             <RotateCcw className="w-4 h-4" />
-            <span>タイトル入力に戻る</span>
+            <span className="whitespace-nowrap"><span className="hidden sm:inline">タイトル入力に</span>戻る</span>
           </button>
         </div>
       </div>
@@ -435,12 +435,15 @@ export const GameBoard: React.FC<GameBoardProps> = ({
         onDragEnd={handleDragEnd}
       >
         {/* Cards Display Section (Card Pool) */}
-        <div className="bg-slate-800/90 rounded-2xl p-5 border border-slate-700 shadow-xl space-y-4">
-          <div className="flex items-center justify-between">
+        <div className="bg-slate-800/90 rounded-2xl p-3 sm:p-5 border border-slate-700 shadow-xl space-y-3 sm:space-y-4">
+          <div className="flex items-baseline justify-between gap-2">
             <h3 className="text-sm font-bold text-slate-300">
-              文字プール（ドラッグ＆ドロップまたは矢印ボタンで回答欄へ移動 / タップで選択）
+              文字プール
+              <span className="block sm:inline text-xs font-normal text-slate-400 sm:ml-1">
+                ドラッグか↓ボタンで回答欄へ / タップで選択
+              </span>
             </h3>
-            <span className="text-xs text-slate-400">
+            <span className="text-xs text-slate-400 whitespace-nowrap">
               プール内: {poolCards.length} / 全{cards.length}文字
             </span>
           </div>
@@ -482,7 +485,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
             id="pool"
             items={poolCards}
             placeholderText="すべてのカードが回答欄に配置されています"
-            className="flex flex-wrap gap-2.5 sm:gap-3 justify-center min-h-[120px] p-4 bg-slate-900/60 rounded-xl border border-slate-700/50 transition-colors"
+            className="flex flex-wrap gap-1.5 sm:gap-3 justify-center min-h-[100px] p-2 sm:p-4 bg-slate-900/60 rounded-xl border border-slate-700/50 transition-colors"
           >
             {poolCards.map((card, index) => (
               <SortableCardItem
@@ -498,14 +501,14 @@ export const GameBoard: React.FC<GameBoardProps> = ({
         </div>
 
         {/* Answer Drop Zones Section */}
-        <div className="bg-slate-800/90 rounded-2xl p-5 border border-slate-700 shadow-xl space-y-4">
-          <div className="flex items-center justify-between">
+        <div className="bg-slate-800/90 rounded-2xl p-3 sm:p-5 border border-slate-700 shadow-xl space-y-3 sm:space-y-4">
+          <div>
             <h3 className="text-sm font-bold text-slate-300">
-              回答エリア（カードをドロップしてタイトルを作成）
+              回答エリア
+              <span className="block sm:inline text-xs font-normal text-slate-400 sm:ml-1">
+                カードを並べてタイトルを作る（↑ボタンでプールに戻す）
+              </span>
             </h3>
-            <span className="text-xs text-slate-400">
-              カードをドラッグまたは矢印でプールに戻せます
-            </span>
           </div>
 
           <div className="space-y-4">
@@ -519,10 +522,10 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               return (
                 <div
                   key={containerId}
-                  className="bg-slate-900/80 rounded-xl p-4 border border-slate-700/80 space-y-2.5"
+                  className="bg-slate-900/80 rounded-xl p-2.5 sm:p-4 border border-slate-700/80 space-y-2.5"
                 >
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-pink-400 px-2 py-0.5 bg-pink-500/10 rounded border border-pink-500/20">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="shrink-0 text-xs font-bold text-pink-400 px-2 py-0.5 bg-pink-500/10 rounded border border-pink-500/20">
                       回答 {idx + 1}
                     </span>
                     <div className="text-xs text-slate-300 font-medium">
@@ -543,7 +546,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
                     id={containerId}
                     items={answerCards}
                     placeholderText="ここにカードをドラッグ＆ドロップ（またはカードの矢印ボタン）"
-                    className="flex flex-wrap gap-2.5 items-center min-h-[90px] p-3 rounded-lg border border-dashed border-slate-700 bg-slate-950/50 transition-colors"
+                    className="flex flex-wrap gap-1.5 sm:gap-2.5 items-center min-h-[80px] p-2 sm:p-3 rounded-lg border border-dashed border-slate-700 bg-slate-950/50 transition-colors"
                   >
                     {answerCards.map((card, index) => (
                       <SortableCardItem
@@ -564,7 +567,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
           {/* FINAL ANSWER Submit Button */}
           <button
             onClick={onSubmitAnswer}
-            className="w-full mt-4 py-4 px-6 bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 hover:from-pink-600 hover:via-rose-600 hover:to-purple-700 text-white font-bold rounded-xl shadow-lg shadow-pink-500/25 active:scale-[0.99] transition-all flex items-center justify-center gap-2 text-lg tracking-wider"
+            className="w-full mt-4 py-3 sm:py-4 px-6 bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 hover:from-pink-600 hover:via-rose-600 hover:to-purple-700 text-white font-bold rounded-xl shadow-lg shadow-pink-500/25 active:scale-[0.99] transition-all flex items-center justify-center gap-2 text-lg tracking-wider"
           >
             <Send className="w-5 h-5" />
             <span>FINAL ANSWER</span>
